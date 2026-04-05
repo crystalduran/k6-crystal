@@ -1,0 +1,478 @@
+{
+  "metrics": {
+    "http_req_failed": {
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 2247
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 64.43662461059175,
+        "min": 42.6143,
+        "med": 59.6012,
+        "max": 1186.8592,
+        "p(90)": 74.46794000000003,
+        "p(95)": 108.44676999999999
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 164.4737,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.8837390298175344,
+        "min": 0
+      }
+    },
+    "http_req_receiving": {
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 26.2506,
+        "p(90)": 5.206460000000001,
+        "p(95)": 5.756969999999999,
+        "avg": 1.0786258566978197
+      },
+      "type": "trend"
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 57.4639,
+        "max": 1186.0481,
+        "p(90)": 72.39054,
+        "p(95)": 106.74618,
+        "avg": 63.165922474410245,
+        "min": 42.3804
+      },
+      "thresholds": {
+        "p(95)<1000": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 2247,
+        "rate": 20.185909985089285
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.4847914552736982,
+        "min": 0,
+        "med": 0,
+        "max": 110.3163,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    },
+    "error_rate": {
+      "values": {
+        "rate": 0.0008900756564307966,
+        "passes": 2,
+        "fails": 2245
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 2,
+        "min": 0,
+        "max": 20
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 321,
+        "rate": 2.8837014264413265
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 2.2393,
+        "p(90)": 0.38720000000000004,
+        "p(95)": 0.5047,
+        "avg": 0.08780956831330666
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 42.3804,
+        "med": 57.4639,
+        "max": 1186.0481,
+        "p(90)": 72.39054,
+        "p(95)": 106.74618,
+        "avg": 63.165922474410245
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 263690,
+        "rate": 2368.8574116458362
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.39478949710725414,
+        "min": 0,
+        "med": 0,
+        "max": 47.599
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 20,
+        "min": 20,
+        "max": 20
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 11110354,
+        "rate": 99809.79338962024
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 61.99948704939917,
+        "min": 42.0374,
+        "med": 54.3729,
+        "max": 1186.0481,
+        "p(90)": 72.20174,
+        "p(95)": 106.28954999999999
+      }
+    },
+    "total_requests": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 20.185909985089285,
+        "count": 2247
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.9997291074089124,
+        "passes": 7381,
+        "fails": 2
+      }
+    },
+    "post_request_duration": {
+      "type": "trend",
+      "contains": "default",
+      "values": {
+        "avg": 65.87386355140183,
+        "min": 59.3402,
+        "med": 66.1034,
+        "max": 101.3845,
+        "p(90)": 69.4907,
+        "p(95)": 70.4574
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 5455.032756386291,
+        "min": 5372.416,
+        "med": 5430.4331,
+        "max": 6547.0444,
+        "p(90)": 5542.2967,
+        "p(95)": 5609.8931
+      }
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "name": "GET /posts",
+        "path": "::GET /posts",
+        "id": "2540d98efe8a6f371e30beb79d0ba941",
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 200",
+              "path": "::GET /posts::status es 200",
+              "id": "4f524cbd2c6e92310fb06fa6bf004aaf",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "respuesta es un array",
+              "path": "::GET /posts::respuesta es un array",
+              "id": "95869f56ffe03b8958e4e43bacd3aeed",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "contiene 100 posts",
+              "path": "::GET /posts::contiene 100 posts",
+              "id": "33943c66c2e4e5e97a027f87e09bc92f",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "passes": 321,
+              "fails": 0,
+              "name": "tiempo < 800ms",
+              "path": "::GET /posts::tiempo < 800ms",
+              "id": "a4f169f79c2fd3cfa3867977e14cae4c"
+            }
+          ]
+      },
+      {
+        "name": "GET /posts/:id",
+        "path": "::GET /posts/:id",
+        "id": "e79444f7d676a2c78c3f266f3fb76499",
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 200",
+              "path": "::GET /posts/:id::status es 200",
+              "id": "6ba31062e70691845c2431b944574382",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "tiene título",
+              "path": "::GET /posts/:id::tiene título",
+              "id": "f3b31d245e08ca8777a845c5885111ed",
+              "passes": 321
+            },
+            {
+              "path": "::GET /posts/:id::tiempo < 500ms",
+              "id": "00641b05c4aabd89eef403f13e44c7c0",
+              "passes": 320,
+              "fails": 1,
+              "name": "tiempo < 500ms"
+            }
+          ]
+      },
+      {
+        "name": "GET /posts/:id/comments",
+        "path": "::GET /posts/:id/comments",
+        "id": "386da22d724ff8ceb9d38e1caf954503",
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 200",
+              "path": "::GET /posts/:id/comments::status es 200",
+              "id": "84eb9e11fca287c399fc29f89d3174d6",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "id": "6d494c3af98efaff4f560e05c5a553b0",
+              "passes": 321,
+              "fails": 0,
+              "name": "respuesta es un array",
+              "path": "::GET /posts/:id/comments::respuesta es un array"
+            },
+            {
+              "name": "comentarios tienen email",
+              "path": "::GET /posts/:id/comments::comentarios tienen email",
+              "id": "8aea9bc398d8a4f093eea402262f3fdd",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "tiempo < 600ms",
+              "path": "::GET /posts/:id/comments::tiempo < 600ms",
+              "id": "579f525a6a4b8e3981d94231e91faf6b",
+              "passes": 321,
+              "fails": 0
+            }
+          ]
+      },
+      {
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 200",
+              "path": "::GET /users/:id::status es 200",
+              "id": "abfc7ef896df8bb403ce9a3d5d1881d8",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "tiene username",
+              "path": "::GET /users/:id::tiene username",
+              "id": "4aada47f1b5fde8c8aef0b228eae04c0",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "tiene email",
+              "path": "::GET /users/:id::tiene email",
+              "id": "2786fe5c408c6d2b81fc60123af43d1e",
+              "passes": 321
+            },
+            {
+              "passes": 321,
+              "fails": 0,
+              "name": "tiempo < 500ms",
+              "path": "::GET /users/:id::tiempo < 500ms",
+              "id": "0eec27ff44f75d3e67322b0752814526"
+            }
+          ],
+        "name": "GET /users/:id",
+        "path": "::GET /users/:id",
+        "id": "ad7bdfa3af9b0211c61bd5c74de8e832"
+      },
+      {
+        "id": "6d6e405d88fb8682b5e096ccb1a3e95a",
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 201",
+              "path": "::POST /posts::status es 201",
+              "id": "08bbb4592fc608200c9f5d6310b74fba",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "passes": 321,
+              "fails": 0,
+              "name": "tiene id nuevo",
+              "path": "::POST /posts::tiene id nuevo",
+              "id": "e048684cdd9b29d9dfc686cb6bcb669f"
+            },
+            {
+              "name": "tiempo < 1000ms",
+              "path": "::POST /posts::tiempo < 1000ms",
+              "id": "d1ffdaac2d428dd1c0e381b63e35fc52",
+              "passes": 321,
+              "fails": 0
+            }
+          ],
+        "name": "POST /posts",
+        "path": "::POST /posts"
+      },
+      {
+        "groups": [],
+        "checks": [
+            {
+              "name": "status es 200",
+              "path": "::PUT /posts/:id::status es 200",
+              "id": "aae0b2bb30466bda6cd489f49e25331b",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "título actualizado",
+              "path": "::PUT /posts/:id::título actualizado",
+              "id": "ed282fe3c1f600a531a71cc16490a4b7",
+              "passes": 321,
+              "fails": 0
+            },
+            {
+              "name": "tiempo < 800ms",
+              "path": "::PUT /posts/:id::tiempo < 800ms",
+              "id": "4e01b272d1dafef605f6c6c7cd9476f1",
+              "passes": 320,
+              "fails": 1
+            }
+          ],
+        "name": "PUT /posts/:id",
+        "path": "::PUT /posts/:id",
+        "id": "a1ae56ee552f6456ce019e04e4395a3b"
+      },
+      {
+        "checks": [
+          {
+            "name": "status es 200",
+            "path": "::DELETE /posts/:id::status es 200",
+            "id": "6d45ed190bef9e636b1acf40c123a796",
+            "passes": 321,
+            "fails": 0
+          },
+          {
+            "id": "0da6d3344defefe8d629dc6c8ef6bf4d",
+            "passes": 321,
+            "fails": 0,
+            "name": "tiempo < 500ms",
+            "path": "::DELETE /posts/:id::tiempo < 500ms"
+          }
+        ],
+        "name": "DELETE /posts/:id",
+        "path": "::DELETE /posts/:id",
+        "id": "d38540febeddcb5867b1e754544c0271",
+        "groups": []
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "noColor": false,
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": ""
+  },
+  "state": {
+    "testRunDurationMs": 111315.269,
+    "isStdOutTTY": true,
+    "isStdErrTTY": true
+  }
+}
